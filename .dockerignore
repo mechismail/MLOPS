@@ -1,0 +1,10 @@
+mlruns
+__pycache__
+*.png
+*.pyc
+.venv
+.vscode
+.git
+.gitignore
+training-requirements.txt
+train_pipeline.py
